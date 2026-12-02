@@ -362,12 +362,11 @@
           </ul>
         </div>
 
-        <!-- Les demandes sont envoyées à infinity.formation@hotmail.com via FormSubmit (formsubmit.co) -->
-        <form class="formulaire" id="formulaire" action="https://formsubmit.co/infinity.formation@hotmail.com" method="POST">
+        <!-- Les demandes sont envoyées à infinity.formation@hotmail.com via Formspree (formspree.io).
+             Formulaire Formspree : mzernjnq -->
+        <form class="formulaire" id="formulaire" action="https://formspree.io/f/mzernjnq" method="POST">
           <input type="hidden" name="_subject" value="Nouvelle demande d'inscription — site S3K Auto École">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="text" name="_honey" class="piege" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="text" name="_gotcha" class="piege" tabindex="-1" autocomplete="off" aria-hidden="true">
 
           <div class="formulaire__ligne">
             <div class="champ">
@@ -497,7 +496,7 @@
       });
       document.getElementById('annee').textContent = new Date().getFullYear();
 
-      // Envoi du formulaire sans quitter la page (FormSubmit AJAX)
+      // Envoi du formulaire sans quitter la page (Formspree)
       var form = document.getElementById('formulaire');
       var statut = document.getElementById('statut');
       var bouton = document.getElementById('envoyer');
@@ -508,14 +507,13 @@
         bouton.textContent = 'Envoi en cours…';
         statut.className = 'formulaire__statut';
         statut.textContent = '';
-        fetch('https://formsubmit.co/ajax/infinity.formation@hotmail.com', {
+        fetch(form.action, {
           method: 'POST',
           headers: { 'Accept': 'application/json' },
           body: new FormData(form)
         })
-          .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
-          .then(function (res) {
-            if (!res.ok || String(res.d.success) === 'false') throw new Error(res.d.message || 'Erreur');
+          .then(function (r) {
+            if (!r.ok) throw new Error('Erreur ' + r.status);
             form.reset();
             statut.className = 'formulaire__statut ok';
             statut.textContent = 'Merci ! Votre demande a bien été envoyée. Nous vous rappelons très vite.';
