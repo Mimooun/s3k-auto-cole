@@ -2,32 +2,41 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>S3K Auto Moto École Roubaix | Permis B, conduite accompagnée, permis A</title>
-  <meta name="description" content="Auto-école et moto-école à Roubaix : permis B dès 990 €, conduite accompagnée, boîte automatique, permis A. Peugeot 208, code en salle, paiement en 3× sans frais. 15 avenue André Diligent.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>S3K Auto Moto École Roubaix | Permis B, conduite accompagnée, permis moto</title>
+  <meta name="description" content="Auto-école et moto-école à Roubaix : permis B dès 990 €, conduite accompagnée, boîte automatique, permis moto. Peugeot 208, code en salle, paiement en 3× sans frais. 15 avenue André Diligent.">
+  <link rel="canonical" href="https://s3k-automotoecole.fr/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="S3K Auto Moto École">
+  <meta property="og:title" content="S3K Auto Moto École — permis auto et moto à Roubaix">
+  <meta property="og:description" content="Permis B dès 990 €, conduite accompagnée, boîte automatique, permis moto. Paiement en 3× sans frais.">
+  <meta property="og:url" content="https://s3k-automotoecole.fr/">
+  <meta property="og:image" content="https://s3k-automotoecole.fr/img/logo-s3k-auto-ecole.png">
+  <meta name="theme-color" content="#121212">
   <link rel="icon" type="image/png" href="img/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "DrivingSchool",
     "name": "S3K Auto Moto École",
+    "url": "https://s3k-automotoecole.fr/",
+    "logo": "https://s3k-automotoecole.fr/img/logo-s3k-auto-ecole.png",
     "telephone": ["+33320533173", "+33689413432"],
-    "email": "infinity.formation@hotmail.com",
+    "email": "contact@s3k-automotoecole.fr",
+    "priceRange": "€€",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "15 Avenue André Diligent",
+      "streetAddress": "15 avenue André Diligent",
       "postalCode": "59100",
       "addressLocality": "Roubaix",
       "addressCountry": "FR"
     },
     "openingHoursSpecification": [
       {"@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "14:00", "closes": "19:00"},
-      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"], "opens": "10:00", "closes": "12:00"},
-      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"], "opens": "14:00", "closes": "19:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "12:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "14:00", "closes": "19:00"},
       {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "14:00"}
     ]
   }
@@ -35,174 +44,210 @@
 </head>
 <body>
 
-  <!-- Bandeau contact -->
-  <div class="bandeau">
-    <div class="conteneur">
-      <span class="bandeau__adresse">15 Avenue André Diligent, 59100 Roubaix</span>
-      <div class="bandeau__tel">
-        <a href="tel:+33320533173">03 20 53 31 73</a>
-        <a href="tel:+33689413432">06 89 41 34 32</a>
-      </div>
-    </div>
-  </div>
-
   <!-- En-tête -->
-  <header class="entete" id="entete">
-    <div class="conteneur">
-      <a href="#accueil" class="logo" aria-label="S3K Auto École — accueil">
+  <header class="entete">
+    <div class="conteneur entete__haut">
+      <a href="#accueil" class="entete__logo" aria-label="S3K Auto Moto École — accueil">
         <img src="img/logo-s3k-auto-ecole.png" alt="S3K Auto École" width="1394" height="150">
       </a>
-      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="nav" id="nav" aria-label="Navigation principale">
-        <a href="#formations">Formations &amp; tarifs</a>
-        <a href="#atouts">Nos atouts</a>
+      <p class="entete__agence">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        Agence de Roubaix · 15 avenue André Diligent
+      </p>
+      <div class="entete__contact">
+        <p class="entete__tel"><small>Un projet de permis ?</small><a href="tel:+33320533173">03 20 53 31 73</a></p>
+        <a href="#demande" class="btn btn--or">Nous contacter</a>
+      </div>
+      <div class="entete__mobile">
+        <a href="#demande" class="btn btn--noir">S'inscrire</a>
+        <button type="button" class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="tiroir">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="conteneur entete__bas">
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#forfaits">Permis B</a>
+        <a href="#moto">Permis moto</a>
         <a href="#inscription">Inscription</a>
         <a href="#horaires">Horaires</a>
-        <a href="#acces">Plan d'accès</a>
-        <a href="#demande" class="btn btn--or">S'inscrire</a>
+        <a href="#acces">Nous trouver</a>
       </nav>
+      <div class="entete__actions">
+        <a href="#demande" class="btn btn--noir">S'inscrire</a>
+      </div>
     </div>
   </header>
 
+  <!-- Menu mobile : panneau latéral -->
+  <div class="tiroir" id="tiroir" aria-hidden="true">
+    <button type="button" class="tiroir__fond" tabindex="-1" aria-label="Fermer le menu" data-fermer></button>
+    <div class="tiroir__panneau" role="dialog" aria-modal="true" aria-label="Menu">
+      <div class="tiroir__tete">
+        <img src="img/logo-s3k-auto-ecole.png" alt="S3K Auto École" width="1394" height="150">
+        <button type="button" class="tiroir__fermer" aria-label="Fermer le menu" data-fermer>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <nav aria-label="Menu du site">
+        <a href="#forfaits">Permis B</a>
+        <a href="#moto">Permis moto</a>
+        <a href="#inscription">Inscription</a>
+        <a href="#horaires">Horaires</a>
+        <a href="#acces">Nous trouver</a>
+      </nav>
+      <a href="#demande" class="btn btn--or">S'inscrire en ligne</a>
+    </div>
+  </div>
+
   <main>
 
-    <!-- Hero -->
-    <section class="hero" id="accueil">
-      <div class="conteneur">
-        <div>
-          <div class="badges">
-            <span class="badge">Permis B</span>
-            <span class="badge">Permis A</span>
-            <span class="badge badge--ligne">Agrément E 26 059 00 170</span>
-          </div>
-          <h1>Votre permis auto et moto <em>à Roubaix</em></h1>
-          <p class="hero__texte">Code, conduite, conduite accompagnée ou boîte automatique : une formation conforme au REMC, sur Peugeot 208, avec un suivi pédagogique adapté à votre progression.</p>
-          <div class="hero__actions">
-            <a href="#demande" class="btn btn--or">Je m'inscris en ligne</a>
-            <a href="#formations" class="btn btn--contour">Voir nos formules</a>
-            </div>
-          <ul class="hero__plus">
-            <li>Paiement en 3× sans frais</li>
-            <li>Code en salle inclus</li>
-            <li>Livret numérique SAROOL</li>
-          </ul>
-        </div>
+    <!-- Accueil -->
+    <section class="conteneur hero" id="accueil" aria-labelledby="titre-accueil">
+      <div>
+        <h1 class="titre" id="titre-accueil">Votre permis auto et moto, <span class="or">à Roubaix</span>.</h1>
+        <p class="hero__texte">Code, conduite, conduite accompagnée ou boîte automatique : une formation conforme au REMC, sur Peugeot 208, avec un suivi adapté à votre progression.</p>
+        <form class="hero__form" action="#demande" id="choix-rapide">
+          <label>
+            <span class="sr-only">Formation souhaitée</span>
+            <select class="champ-select" name="formation" id="choix-formation">
+              <option value="">Choisir une formation</option>
+              <option>Forfait B — 20 leçons (990 €)</option>
+              <option>Conduite accompagnée AAC — 20 leçons (1 390 €)</option>
+              <option>Boîte automatique — 13 leçons (750 €)</option>
+              <option>AAC boîte automatique — 13 leçons (1 200 €)</option>
+              <option>Permis moto</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn--or">Je m'inscris en ligne
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </form>
+        <ul class="hero__atouts">
+          <li><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.4-3 8.3-7 9.5C8 19.3 5 15.4 5 11V6z"/><path d="M9 12l2 2 4-4"/></svg></span>Agrément E 26 059 00 170</li>
+          <li><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg></span>Paiement en 3× sans frais</li>
+          <li><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5h16v14z"/><path d="M8 9h8M8 13h5"/></svg></span>Code en salle inclus</li>
+        </ul>
+      </div>
 
-        <aside class="carte-offre" aria-label="Forfait le plus choisi">
-          <span class="carte-offre__label">Le plus choisi</span>
-          <p class="carte-offre__titre">Forfait Permis B</p>
-          <p class="carte-offre__prix">990 € <small>TTC</small></p>
-          <ul>
-            <li>20 leçons de conduite de 55 min</li>
-            <li>Accès à la salle de code</li>
-            <li>Démarches administratives</li>
-            <li>Livret numérique SAROOL</li>
-          </ul>
-          <a href="#demande" class="btn btn--or">Je m'inscris en ligne</a>
-        </aside>
+      <div class="hero__visuels">
+        <!-- Photo de la Peugeot 208 de l'agence (sans personne) : remplacer ce bloc par
+             <div class="photo photo--haute"><img src="img/voiture.jpg" alt="Peugeot 208 double commande de l'agence"></div> -->
+        <div class="photo photo--haute">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14v-5l-2-5H7l-2 5v5z"/><path d="M5 12h14"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg>
+          <strong>Photo : Peugeot 208 double commande</strong>
+          <span>Véhicule de l'agence, sans personne</span>
+        </div>
+        <div class="offre">
+          <p class="offre__label"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></span>Le plus choisi</p>
+          <h2 class="titre">Forfait permis B</h2>
+          <p>20 leçons · code en salle · livret SAROOL</p>
+          <div class="offre__pied">
+            <span class="prix">990 €<small> TTC</small></span>
+            <a href="#demande">S'inscrire</a>
+          </div>
+        </div>
+        <!-- Photo moto-école : même principe -->
+        <div class="photo photo--basse">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="16.5" r="3.5"/><circle cx="18.5" cy="16.5" r="3.5"/><path d="M5.5 16.5l4-7h5l4 7M9.5 9.5L8 6H6M14.5 9.5l2-3h2"/></svg>
+          <strong>Photo : moto-école</strong>
+          <span class="photo__pastille">Permis A1 · A2 · A</span>
+        </div>
       </div>
     </section>
 
-    <!-- Formations permis B -->
-    <section class="section" id="formations">
+    <!-- Forfaits voiture -->
+    <section class="section section--creme" id="forfaits" aria-labelledby="titre-forfaits">
       <div class="conteneur">
         <div class="entete-section">
-          <span class="surtitre">Auto-école · Permis B</span>
-          <h2 class="titre-section">Nos forfaits voiture</h2>
-          <p class="intro">Tous nos forfaits comprennent les démarches administratives, l'accès à la salle de code, le livret numérique SAROOL et des leçons conformes au REMC (50 min de conduite + 5 min de bilan). Prix TTC.</p>
-        </div>
-
-        <div class="grille grille--4">
-          <article class="tarif tarif--vedette">
-            <span class="tarif__etiquette">LE PLUS CHOISI</span>
-            <h3>Forfait B</h3>
-            <p class="tarif__prix">990 € <span>TTC</span></p>
-            <ul>
-              <li>Démarches administratives</li>
-              <li>Accès à la salle de cours de code</li>
-              <li>Application SAROOL — livret numérique</li>
-              <li><strong>20 leçons</strong> de conduite conformes au REMC</li>
-            </ul>
-            <p class="tarif__pied">Payable en 3× sans frais</p>
-          </article>
-          <article class="tarif">
-            <h3>Conduite accompagnée (AAC)</h3>
-            <p class="tarif__prix">1 390 € <span>TTC</span></p>
-            <ul>
-              <li>Démarches administratives</li>
-              <li>Accès à la salle de cours de code</li>
-              <li>Application SAROOL — livret numérique</li>
-              <li><strong>20 leçons</strong> de conduite conformes au REMC</li>
-              <li><strong>2 rendez-vous pédagogiques</strong> inclus</li>
-            </ul>
-            <p class="tarif__pied">Payable en 3× sans frais</p>
-          </article>
-          <article class="tarif">
-            <h3>Forfait boîte automatique (BA)</h3>
-            <p class="tarif__prix">750 € <span>TTC</span></p>
-            <ul>
-              <li>Démarches administratives</li>
-              <li>Accès à la salle de cours de code</li>
-              <li>Application SAROOL — livret numérique</li>
-              <li><strong>13 leçons</strong> de conduite conformes au REMC</li>
-            </ul>
-            <p class="tarif__pied">Payable en 2× sans frais</p>
-          </article>
-          <article class="tarif">
-            <h3>AAC boîte automatique</h3>
-            <p class="tarif__prix">1 200 € <span>TTC</span></p>
-            <ul>
-              <li>Démarches administratives</li>
-              <li>Accès à la salle de cours de code</li>
-              <li>Application SAROOL — livret numérique</li>
-              <li><strong>13 leçons</strong> de conduite conformes au REMC</li>
-              <li><strong>2 rendez-vous pédagogiques</strong> inclus</li>
-            </ul>
-            <p class="tarif__pied">Payable en 2× sans frais</p>
-          </article>
-        </div>
-        <p class="mention">Leçons de 55 min : 50 minutes de conduite effective + 5 minutes de bilan. Évaluation de départ obligatoire (55 €) en supplément.</p>
-
-        <!-- Moto -->
-        <div class="entete-section" style="margin-top: 80px;">
-          <span class="surtitre">Moto-école · Permis A</span>
-          <h2 class="titre-section">Nos formations deux-roues</h2>
-        </div>
-        <div class="grille grille--5">
-          <article class="moto"><h3>Forfait AM / BSR</h3><p>Deux-roues</p><strong>990 € TTC</strong></article>
-          <article class="moto"><h3>Forfait A1</h3><p>20 leçons, cours de code inclus</p><strong>1 390 € TTC</strong></article>
-          <article class="moto"><h3>Passerelle A1</h3><p>7 leçons · 125 cm³</p><strong>1 200 € TTC</strong></article>
-          <article class="moto"><h3>Forfait A2</h3><p>20 leçons, cours de code inclus</p><strong>750 € TTC</strong></article>
-          <article class="moto"><h3>Passerelle A2 → A</h3><p>7 leçons</p><strong>Tarif : nous consulter</strong></article>
-        </div>
-        <div class="moto-sup">
-          <span class="moto-sup__titre">Prestations moto à l'unité</span>
-          <ul>
-            <li><span>Évaluation de départ (obligatoire)</span><strong>55 €</strong></li>
-            <li><span>Leçon de conduite (55 min)</span><strong>55 €</strong></li>
-            <li><span>Accompagnement à l'examen</span><strong>55 €</strong></li>
-            <li><span>Pass Rousseau — code en ligne (3 mois)</span><strong>50 €</strong></li>
-          </ul>
-        </div>
-
-        <!-- Prestations -->
-        <div class="prestations">
           <div>
-            <h3>Prestations voiture à l'unité</h3>
-            <p>Tous nos forfaits incluent un bilan de conduite personnalisé et un suivi pédagogique adapté à votre progression. L'évaluation de départ est obligatoire.</p>
+            <span class="surtitre">Auto-école · Permis B</span>
+            <h2 class="titre titre--section" id="titre-forfaits">Nos forfaits <span class="or">voiture</span></h2>
           </div>
-          <div>
-            <ul class="liste-prix">
-              <li><span>Évaluation de départ (obligatoire)</span><strong>55 €</strong></li>
-              <li><span>Leçon de conduite (55 min)</span><strong>55 €</strong></li>
-              <li><span>Leçon de perfectionnement (55 min)</span><strong>55 €</strong></li>
-              <li><span>Accompagnement à l'examen</span><strong>55 €</strong></li>
-              <li><span>Rendez-vous pédagogique AAC (supplémentaire)</span><strong>110 €</strong></li>
-              <li><span>Formation code de la route (3 mois)</span><strong>250 €</strong></li>
-              <li><span>Code en ligne Pass Rousseau (3 mois)</span><strong>50 €</strong></li>
+          <p>Tous les forfaits comprennent les démarches administratives, la salle de code, le livret numérique SAROOL et des leçons conformes au REMC (50 min de conduite + 5 min de bilan).</p>
+        </div>
+        <div class="grille">
+          <article class="carte forfait forfait--vedette">
+            <span class="forfait__etiquette">LE PLUS CHOISI</span>
+            <h3 class="titre">Forfait B</h3>
+            <p class="prix">990 € <small>TTC</small></p>
+            <ul>
+              <li class="coche"><span><strong>20 leçons</strong> de conduite</span></li>
+              <li class="coche">Salle de code et démarches</li>
+              <li class="coche">Livret numérique SAROOL</li>
             </ul>
+            <p class="forfait__pied">Payable en 3× sans frais</p>
+          </article>
+          <article class="carte forfait">
+            <h3 class="titre">Conduite accompagnée</h3>
+            <p class="prix">1 390 € <small>TTC</small></p>
+            <ul>
+              <li class="coche"><span><strong>20 leçons</strong> de conduite</span></li>
+              <li class="coche"><span><strong>2 rendez-vous</strong> pédagogiques</span></li>
+              <li class="coche">Salle de code, SAROOL</li>
+            </ul>
+            <p class="forfait__pied">Payable en 3× sans frais</p>
+          </article>
+          <article class="carte forfait">
+            <h3 class="titre">Boîte automatique</h3>
+            <p class="prix">750 € <small>TTC</small></p>
+            <ul>
+              <li class="coche"><span><strong>13 leçons</strong> de conduite</span></li>
+              <li class="coche">Salle de code et démarches</li>
+              <li class="coche">Livret numérique SAROOL</li>
+            </ul>
+            <p class="forfait__pied">Payable en 2× sans frais</p>
+          </article>
+          <article class="carte forfait">
+            <h3 class="titre">Accompagnée, boîte auto</h3>
+            <p class="prix">1 200 € <small>TTC</small></p>
+            <ul>
+              <li class="coche"><span><strong>13 leçons</strong> de conduite</span></li>
+              <li class="coche"><span><strong>2 rendez-vous</strong> pédagogiques</span></li>
+              <li class="coche">Salle de code, SAROOL</li>
+            </ul>
+            <p class="forfait__pied">Payable en 2× sans frais</p>
+          </article>
+        </div>
+        <p class="mention">Leçons de 55 min : 50 minutes de conduite + 5 minutes de bilan. Évaluation de départ obligatoire : 55 €, en supplément.</p>
+      </div>
+    </section>
+
+    <!-- Moto -->
+    <section class="section" id="moto" aria-labelledby="titre-moto">
+      <div class="conteneur">
+        <span class="surtitre">Moto-école · Permis A</span>
+        <h2 class="titre titre--section" id="titre-moto">Nos formations <span class="or">deux-roues</span></h2>
+        <!-- TARIFS MOTO À CONFIRMER : ceux de la première version reprenaient les forfaits voiture. -->
+        <div class="grille grille--moto">
+          <article class="carte moto"><h3 class="titre">AM / BSR</h3><p>Cyclomoteur</p><strong>[TARIF À CONFIRMER]</strong></article>
+          <article class="carte moto"><h3 class="titre">Permis A1</h3><p>20 leçons, code inclus</p><strong>[TARIF À CONFIRMER]</strong></article>
+          <article class="carte moto"><h3 class="titre">Passerelle A1</h3><p>7 leçons · 125 cm³</p><strong>[TARIF À CONFIRMER]</strong></article>
+          <article class="carte moto"><h3 class="titre">Permis A2</h3><p>20 leçons, code inclus</p><strong>[TARIF À CONFIRMER]</strong></article>
+          <article class="carte moto"><h3 class="titre">Passerelle A2 → A</h3><p>7 leçons</p><strong>Nous consulter</strong></article>
+        </div>
+
+        <div class="grille grille--2">
+          <div class="carte tarifs">
+            <h3 class="titre">Prestations voiture à l'unité</h3>
+            <dl class="lignes">
+              <div><dt>Évaluation de départ (obligatoire)</dt><dd>55 €</dd></div>
+              <div><dt>Leçon de conduite (55 min)</dt><dd>55 €</dd></div>
+              <div><dt>Leçon de perfectionnement (55 min)</dt><dd>55 €</dd></div>
+              <div><dt>Accompagnement à l'examen</dt><dd>55 €</dd></div>
+              <div><dt>Rendez-vous pédagogique supplémentaire</dt><dd>110 €</dd></div>
+              <div><dt>Formation code de la route (3 mois)</dt><dd>250 €</dd></div>
+              <div><dt>Code en ligne Pass Rousseau (3 mois)</dt><dd>50 €</dd></div>
+            </dl>
+          </div>
+          <div class="carte tarifs">
+            <h3 class="titre">Prestations moto à l'unité</h3>
+            <dl class="lignes">
+              <div><dt>Évaluation de départ (obligatoire)</dt><dd>55 €</dd></div>
+              <div><dt>Leçon de conduite (55 min)</dt><dd>55 €</dd></div>
+              <div><dt>Accompagnement à l'examen</dt><dd>55 €</dd></div>
+              <div><dt>Code en ligne Pass Rousseau (3 mois)</dt><dd>50 €</dd></div>
+            </dl>
             <p class="mention">Tarifs TTC en vigueur, susceptibles d'évoluer.</p>
           </div>
         </div>
@@ -210,233 +255,166 @@
     </section>
 
     <!-- Atouts -->
-    <section class="section section--blanc" id="atouts">
+    <section class="section section--creme" aria-labelledby="titre-atouts">
       <div class="conteneur">
-        <div class="entete-section">
-          <span class="surtitre">Nos atouts</span>
-          <h2 class="titre-section">Pourquoi choisir S3K ?</h2>
-        </div>
-        <div class="grille grille--4">
-          <div class="atout">
-            <div class="atout__icone"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14v-5l-2-5H7l-2 5v5z"/><path d="M5 12h14"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg></div>
+        <span class="surtitre">Nos atouts</span>
+        <h2 class="titre titre--section" id="titre-atouts">Pourquoi choisir <span class="or">S3K</span> ?</h2>
+        <div class="grille">
+          <div class="carte atout">
+            <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14v-5l-2-5H7l-2 5v5z"/><path d="M5 12h14"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg></span>
             <h3>Peugeot 208</h3>
             <p>Des véhicules récents à double commande, en boîte manuelle et automatique.</p>
           </div>
-          <div class="atout">
-            <div class="atout__icone"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><circle cx="12" cy="10" r="3"/></svg></div>
-            <h3>Simulateur de conduite <span class="etiquette-bientot">BIENTÔT</span></h3>
-            <p>Prenez vos premiers repères en toute sécurité avant de passer sur la route.</p>
+          <div class="carte atout">
+            <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></svg></span>
+            <h3>Paiement en plusieurs fois</h3>
+            <p>En 3× sans frais pour le permis B et la conduite accompagnée, en 2× pour la boîte automatique.</p>
           </div>
-          <div class="atout">
-            <div class="atout__icone"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
-            <h3>Réservation en ligne</h3>
-            <p>Consultez votre planning et réservez vos leçons avec Planet Permis, 24h/24.</p>
-          </div>
-          <div class="atout">
-            <div class="atout__icone"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <div class="carte atout">
+            <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M9 12l2 2 4-4"/></svg></span>
             <h3>Livret numérique SAROOL</h3>
-            <p>Suivez votre progression conforme au REMC directement sur votre téléphone.</p>
+            <p>Votre progression, conforme au REMC, suivie sur votre téléphone.</p>
+          </div>
+          <div class="carte atout">
+            <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <h3>Simulateur de conduite <span class="bientot">BIENTÔT</span></h3>
+            <p>Vos premiers repères en toute sécurité, avant de prendre la route.</p>
           </div>
         </div>
 
-        <div class="planet">
+        <div class="bandeau-noir">
           <div>
-            <h3>Déjà élève chez nous ?</h3>
-            <p>Retrouvez votre planning et réservez vos leçons sur votre espace Planet Permis.</p>
+            <h3 class="titre">Une question avant de vous inscrire ?</h3>
+            <p>Appelez l'agence ou passez nous voir : on vous explique tout et on prépare votre dossier ensemble.</p>
           </div>
-          <!-- TODO : remplacer # par le lien de votre espace Planet Permis -->
-          <a href="#" class="btn btn--or" target="_blank" rel="noopener">Mon espace Planet Permis</a>
+          <a href="tel:+33320533173" class="btn btn--or">Appeler le 03 20 53 31 73</a>
         </div>
       </div>
     </section>
 
     <!-- Inscription -->
-    <section class="section" id="inscription">
-      <div class="conteneur inscription">
+    <section class="section" id="inscription" aria-labelledby="titre-inscription">
+      <div class="conteneur deux-colonnes">
         <div>
-          <div class="entete-section">
-            <span class="surtitre">Inscription</span>
-            <h2 class="titre-section">Pièces à fournir</h2>
-          </div>
-          <div class="grille grille--2">
-            <div class="piece"><strong>Pièce d'identité en cours de validité</strong><span>Carte nationale d'identité, titre de séjour ou passeport</span></div>
-            <div class="piece"><strong>Justificatif de domicile de moins de 3 mois</strong><span>Facture de gaz, d'eau, de téléphone…</span></div>
-            <div class="piece"><strong>E-photo agréée ANTS</strong><span>Pour l'inscription au code</span></div>
-            <div class="piece"><strong>Attestation d'hébergement signée</strong><span>Si vous êtes hébergé, au même nom que l'hébergeant</span></div>
-            <div class="piece"><strong>Journée Défense et Citoyenneté</strong><span>De 17 à 25 ans</span></div>
-            <div class="piece"><strong>ASSR 2</strong><span>Pour les moins de 16 ans</span></div>
-          </div>
+          <span class="surtitre">Inscription</span>
+          <h2 class="titre titre--section" id="titre-inscription">Les pièces <span class="or">à fournir</span></h2>
+          <ol class="pieces">
+            <li class="carte"><p><strong>Pièce d'identité en cours de validité</strong><span>Carte d'identité, titre de séjour ou passeport</span></p></li>
+            <li class="carte"><p><strong>Justificatif de domicile de moins de 3 mois</strong><span>Facture de gaz, d'eau, de téléphone…</span></p></li>
+            <li class="carte"><p><strong>E-photo agréée ANTS</strong><span>Pour l'inscription au code</span></p></li>
+            <li class="carte"><p><strong>Attestation d'hébergement signée</strong><span>Si vous êtes hébergé, au même nom que l'hébergeant</span></p></li>
+            <li class="carte"><p><strong>Journée Défense et Citoyenneté</strong><span>De 17 à 25 ans · ASSR 2 pour les moins de 16 ans</span></p></li>
+          </ol>
         </div>
-        <aside class="paiement">
-          <h3>Moyens de paiement</h3>
+        <aside class="paiement" aria-labelledby="titre-paiement">
+          <h3 class="titre" id="titre-paiement">Moyens de paiement</h3>
           <ul>
-            <li>Espèces</li>
-            <li>Chèque</li>
-            <li>Virement</li>
+            <li class="coche">Espèces</li>
+            <li class="coche">Chèque</li>
+            <li class="coche">Virement</li>
           </ul>
-          <div class="paiement__fois">Paiement en 3× sans frais<span>Forfait B et AAC · 2× pour les forfaits boîte automatique</span></div>
+          <div class="paiement__fois">
+            <strong>Paiement en 3× sans frais</strong>
+            <p>Forfait B et conduite accompagnée · 2× pour la boîte automatique</p>
+          </div>
+          <a href="#demande" class="btn btn--or btn--plein">Commencer mon inscription</a>
         </aside>
       </div>
     </section>
 
-    <!-- Horaires -->
-    <section class="section section--blanc" id="horaires">
-      <div class="conteneur">
-        <div class="entete-section">
-          <span class="surtitre">Horaires</span>
-          <h2 class="titre-section">Quand nous trouver ?</h2>
-        </div>
-        <div class="grille grille--2">
-          <div class="horaire">
-            <h3>Bureau &amp; cours de code</h3>
-            <dl>
-              <div><dt>Lundi</dt><dd>14h – 19h</dd></div>
-              <div><dt>Mardi au vendredi</dt><dd>10h – 12h · 14h – 19h</dd></div>
-              <div><dt>Samedi</dt><dd>10h – 14h</dd></div>
-              <div class="ferme"><dt>Dimanche</dt><dd>Fermé</dd></div>
-            </dl>
-          </div>
-          <div class="horaire">
-            <h3>Leçons de conduite</h3>
-            <dl>
-              <div><dt>Lundi au vendredi</dt><dd>8h – 20h</dd></div>
-              <div><dt>Samedi</dt><dd>8h – 14h</dd></div>
-              <div class="ferme"><dt>Dimanche</dt><dd>Fermé</dd></div>
-            </dl>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Accès -->
-    <section class="section" id="acces">
-      <div class="conteneur acces">
+    <!-- Horaires et accès -->
+    <section class="section section--creme" id="horaires" aria-labelledby="titre-horaires">
+      <div class="conteneur deux-colonnes">
         <div>
-          <span class="surtitre">Plan d'accès</span>
-          <h2 class="titre-section">Venir à l'agence</h2>
-          <p class="adresse"><strong>S3K Auto Moto École</strong><br>15 Avenue André Diligent<br>59100 Roubaix</p>
-          <h3>En transports en commun</h3>
-          <ul class="transports">
-            <li><span class="pastille pastille--train">Train</span><span>Ligne <strong>K80</strong></span></li>
-            <li><span class="pastille pastille--metro">Métro</span><span>Ligne <strong>M2</strong></span></li>
-            <li><span class="pastille pastille--bus">Bus</span><span>Lignes <strong>34, L8, L9, C5, P5</strong></span></li>
-          </ul>
-          <div class="acces__boutons">
-            <a class="btn btn--noir" href="https://www.google.com/maps/dir/?api=1&amp;destination=15+Avenue+Andr%C3%A9+Diligent+59100+Roubaix" target="_blank" rel="noopener">Calculer mon itinéraire</a>
-            <a class="btn btn--contour" href="https://www.ilevia.fr" target="_blank" rel="noopener">Horaires Ilévia</a>
+          <span class="surtitre">Horaires</span>
+          <h2 class="titre titre--section" id="titre-horaires">Quand nous <span class="or">trouver</span> ?</h2>
+          <div class="empile">
+            <div class="carte horaire">
+              <h3>Bureau et cours de code</h3>
+              <dl class="lignes">
+                <div><dt>Lundi</dt><dd>14 h – 19 h</dd></div>
+                <div><dt>Mardi au vendredi</dt><dd>10 h – 12 h · 14 h – 19 h</dd></div>
+                <div><dt>Samedi</dt><dd>10 h – 14 h</dd></div>
+                <div class="ferme"><dt>Dimanche</dt><dd>Fermé</dd></div>
+              </dl>
+            </div>
+            <div class="carte horaire">
+              <h3>Leçons de conduite</h3>
+              <dl class="lignes">
+                <div><dt>Lundi au vendredi</dt><dd>8 h – 20 h</dd></div>
+                <div><dt>Samedi</dt><dd>8 h – 14 h</dd></div>
+                <div class="ferme"><dt>Dimanche</dt><dd>Fermé</dd></div>
+              </dl>
+            </div>
           </div>
         </div>
-        <div class="carte">
-          <iframe title="Carte : 15 Avenue André Diligent, Roubaix" src="https://www.google.com/maps?q=15+Avenue+Andr%C3%A9+Diligent,+59100+Roubaix&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-        </div>
-      </div>
-    </section>
-
-    <!-- Labels et partenaires -->
-    <section class="section section--blanc labels">
-      <div class="conteneur">
-        <span class="surtitre">Labels &amp; partenaires</span>
-        <!-- Remplacez chaque texte par <img src="img/logo-xxx.png" alt="..."> une fois les logos obtenus -->
-        <div class="grille grille--labels">
-          <div class="label">Qualiopi</div>
-          <div class="label">Label qualité</div>
-          <div class="label">Mon Compte Formation (CPF)</div>
-          <div class="label">Région Hauts-de-France</div>
-          <div class="label">Ville de Roubaix</div>
-          <div class="label">Planet Permis</div>
+        <div id="acces">
+          <span class="surtitre">Plan d'accès</span>
+          <h2 class="titre titre--section">Venir à <span class="or">l'agence</span></h2>
+          <div class="carte acces empile">
+            <p class="acces__adresse"><strong>S3K Auto Moto École</strong><br>15 avenue André Diligent, 59100 Roubaix</p>
+            <ul class="transports">
+              <li><strong>Métro</strong> M2</li>
+              <li><strong>Train</strong> K80</li>
+              <li><strong>Bus</strong> 34, L8, L9, C5, P5</li>
+            </ul>
+            <!-- La carte Google ne se charge qu'après un clic : aucune donnée n'est envoyée à Google avant. -->
+            <div class="carte-plan" id="carte-plan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>
+              <span>La carte est fournie par Google Maps : elle ne se charge que si vous le demandez.</span>
+              <button type="button" class="btn btn--ligne" id="afficher-carte" style="height:44px;font-size:15px">Afficher la carte</button>
+            </div>
+            <a class="btn btn--noir" href="https://www.google.com/maps/dir/?api=1&amp;destination=15+avenue+Andr%C3%A9+Diligent+59100+Roubaix" target="_blank" rel="noopener">Calculer mon itinéraire<span class="sr-only"> (Google Maps, nouvel onglet)</span></a>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Formulaire de demande d'inscription -->
-    <section class="section section--noir" id="demande">
-      <div class="conteneur demande">
+    <section class="section section--noire" id="demande" aria-labelledby="titre-demande">
+      <div class="conteneur deux-colonnes">
         <div class="demande__intro">
           <span class="surtitre">Demande d'inscription</span>
-          <h2 class="titre-section">Inscrivez-vous en ligne</h2>
+          <h2 class="titre titre--section" id="titre-demande">Inscrivez-vous <span class="or">en ligne</span></h2>
           <p>Remplissez ce formulaire : nous vous rappelons rapidement pour fixer votre évaluation de départ et finaliser votre dossier à l'agence.</p>
           <ul class="demande__contact">
-            <li><a href="tel:+33320533173">03 20 53 31 73</a></li>
-            <li><a href="tel:+33689413432">06 89 41 34 32</a></li>
-            <li><a href="mailto:infinity.formation@hotmail.com">infinity.formation@hotmail.com</a></li>
+            <li><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><a href="tel:+33320533173">03 20 53 31 73</a></li>
+            <li><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><a href="tel:+33689413432">06 89 41 34 32</a></li>
+            <li><span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><a href="mailto:contact@s3k-automotoecole.fr">contact@s3k-automotoecole.fr</a></li>
           </ul>
         </div>
 
-        <!-- Les demandes sont envoyées à infinity.formation@hotmail.com via Formspree (formspree.io).
-             Formulaire Formspree : mzernjnq -->
+        <!-- Les demandes sont envoyées par Formspree (formspree.io, formulaire mzernjnq) à l'adresse configurée dans Formspree. -->
         <form class="formulaire" id="formulaire" action="https://formspree.io/f/mzernjnq" method="POST">
-          <input type="hidden" name="_subject" value="Nouvelle demande d'inscription — site S3K Auto École">
+          <input type="hidden" name="_subject" value="Nouvelle demande d'inscription — site S3K Auto Moto École">
           <input type="text" name="_gotcha" class="piege" tabindex="-1" autocomplete="off" aria-hidden="true">
-
           <div class="formulaire__ligne">
-            <div class="champ">
-              <label for="nom">Nom *</label>
-              <input id="nom" name="Nom" type="text" required autocomplete="family-name">
-            </div>
-            <div class="champ">
-              <label for="prenom">Prénom *</label>
-              <input id="prenom" name="Prénom" type="text" required autocomplete="given-name">
-            </div>
+            <label>Nom *<input name="Nom" type="text" required autocomplete="family-name"></label>
+            <label>Prénom *<input name="Prénom" type="text" required autocomplete="given-name"></label>
+            <label>Téléphone *<input name="Téléphone" type="tel" required autocomplete="tel" placeholder="06 12 34 56 78"></label>
+            <label>E-mail *<input name="email" type="email" required autocomplete="email"></label>
           </div>
           <div class="formulaire__ligne">
-            <div class="champ">
-              <label for="tel">Téléphone *</label>
-              <input id="tel" name="Téléphone" type="tel" required autocomplete="tel" placeholder="06 12 34 56 78">
-            </div>
-            <div class="champ">
-              <label for="email">E-mail *</label>
-              <input id="email" name="email" type="email" required autocomplete="email">
-            </div>
-          </div>
-          <div class="formulaire__ligne">
-            <div class="champ">
-              <label for="naissance">Date de naissance</label>
-              <input id="naissance" name="Date de naissance" type="date">
-            </div>
-            <div class="champ">
-              <label for="formation">Formation souhaitée *</label>
-              <select id="formation" name="Formation" required>
+            <label>Date de naissance<input name="Date de naissance" type="date"></label>
+            <label>Formation souhaitée *
+              <select name="Formation" id="formation" required>
                 <option value="">Choisir…</option>
                 <option>Forfait B — 20 leçons (990 €)</option>
                 <option>Conduite accompagnée AAC — 20 leçons (1 390 €)</option>
                 <option>Boîte automatique — 13 leçons (750 €)</option>
                 <option>AAC boîte automatique — 13 leçons (1 200 €)</option>
-                <option>Moto AM / BSR (990 €)</option>
-                <option>Moto A1 — 20 leçons (1 390 €)</option>
-                <option>Passerelle A1 — 7 leçons (1 200 €)</option>
-                <option>Moto A2 — 20 leçons (750 €)</option>
-                <option>Passerelle A2 vers A — 7 leçons</option>
+                <option>Permis moto</option>
                 <option>Code seul</option>
                 <option>Leçons à l'unité / perfectionnement</option>
                 <option>Je ne sais pas encore</option>
               </select>
-            </div>
+            </label>
           </div>
-          <div class="champ">
-            <label for="message">Message</label>
-            <textarea id="message" name="Message" rows="4" placeholder="Vos disponibilités, vos questions…"></textarea>
-          </div>
-          <div class="champ champ--case">
-            <input id="rgpd" name="Consentement" type="checkbox" value="Oui" required>
-            <label for="rgpd">J'accepte que S3K Auto École utilise ces informations pour me recontacter au sujet de mon inscription. *</label>
-          </div>
-          <button type="submit" class="btn btn--or formulaire__envoyer" id="envoyer">Envoyer ma demande</button>
+          <label>Message<textarea name="Message" rows="3" placeholder="Vos disponibilités, vos questions…"></textarea></label>
+          <label class="case"><input name="Consentement" type="checkbox" value="Oui" required><span>J'accepte que S3K Auto Moto École utilise ces informations pour me recontacter au sujet de mon inscription. <a href="confidentialite.html">Politique de confidentialité</a> *</span></label>
+          <button type="submit" class="btn btn--or btn--plein" id="envoyer">Envoyer ma demande</button>
           <p class="formulaire__statut" id="statut" role="status" aria-live="polite"></p>
         </form>
-      </div>
-    </section>
-
-    <!-- Appel à l'action -->
-    <section class="section cta cta--clair">
-      <div class="conteneur">
-        <span class="surtitre">Prêt à démarrer ?</span>
-        <h2>Passez nous voir ou appelez-nous</h2>
-        <p>On vous explique tout et on prépare votre inscription ensemble.</p>
-        <div class="cta__actions">
-          <a href="tel:+33320533173" class="btn btn--or">03 20 53 31 73</a>
-          <a href="tel:+33689413432" class="btn btn--or">06 89 41 34 32</a>
-          <a href="mailto:infinity.formation@hotmail.com" class="btn btn--contour">Nous écrire</a>
-        </div>
       </div>
     </section>
 
@@ -448,86 +426,36 @@
       <div class="pied__grille">
         <div>
           <img src="img/logo-s3k-auto-ecole-blanc.png" alt="S3K Auto École" width="1394" height="150">
-          <p>Auto-école et moto-école à Roubaix.<br>Permis B, conduite accompagnée, boîte automatique, permis A.</p>
+          <p>Auto-école et moto-école à Roubaix.<br>Permis B, conduite accompagnée, boîte automatique, permis moto.</p>
         </div>
         <div>
-          <h4>Contact</h4>
-          <ul>
-            <li>15 Avenue André Diligent, 59100 Roubaix</li>
-            <li><a href="tel:+33320533173">03 20 53 31 73</a></li>
-            <li><a href="tel:+33689413432">06 89 41 34 32</a></li>
-            <li><a href="mailto:infinity.formation@hotmail.com">infinity.formation@hotmail.com</a></li>
-          </ul>
+          <h2>Contact</h2>
+          <p>15 avenue André Diligent, 59100 Roubaix<br><a href="tel:+33320533173">03 20 53 31 73</a> · <a href="tel:+33689413432">06 89 41 34 32</a><br><a href="mailto:contact@s3k-automotoecole.fr">contact@s3k-automotoecole.fr</a></p>
         </div>
         <div>
-          <h4>Informations légales</h4>
-          <ul>
-            <li>S3K Formation</li>
-            <li>Agrément : E 26 059 00 170</li>
-            <li>SIRET : 109 716 985 000 14</li>
-            <li>Code NAF : 85.53Z</li>
-          </ul>
+          <h2>L'agence</h2>
+          <p>Agrément E 26 059 00 170<br>SIRET <span class="a-completer">[À CONFIRMER]</span><br>Le groupe S3K : <a href="https://s3k-formation.fr" target="_blank" rel="noopener">s3k-formation.fr</a></p>
+        </div>
+        <div>
+          <h2>Informations</h2>
+          <p><a href="mentions-legales.html">Mentions légales</a><br><a href="confidentialite.html">Politique de confidentialité</a></p>
         </div>
       </div>
       <div class="pied__bas">
-        <span>© <span id="annee">2026</span> S3K Formation — Tous droits réservés</span>
+        <span>© <span id="annee">2026</span> S3K Auto Moto École</span>
         <span>Tarifs TTC, indicatifs et susceptibles d'évoluer.</span>
       </div>
     </div>
   </footer>
 
-  <!-- Bouton d'appel fixe sur mobile -->
-  <a href="tel:+33320533173" class="btn btn--or appel-mobile">Appeler l'auto-école</a>
+  <!-- Téléphone : appel et inscription toujours à portée de pouce -->
+  <div class="barre-mobile">
+    <a href="tel:+33320533173" class="btn btn--ligne">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler
+    </a>
+    <a href="#demande" class="btn btn--or">S'inscrire</a>
+  </div>
 
-  <script>
-    (function () {
-      var entete = document.getElementById('entete');
-      var burger = document.getElementById('burger');
-      burger.addEventListener('click', function () {
-        var ouvert = entete.classList.toggle('ouvert');
-        burger.setAttribute('aria-expanded', ouvert ? 'true' : 'false');
-        burger.setAttribute('aria-label', ouvert ? 'Fermer le menu' : 'Ouvrir le menu');
-      });
-      document.querySelectorAll('#nav a').forEach(function (lien) {
-        lien.addEventListener('click', function () {
-          entete.classList.remove('ouvert');
-          burger.setAttribute('aria-expanded', 'false');
-        });
-      });
-      document.getElementById('annee').textContent = new Date().getFullYear();
-
-      // Envoi du formulaire sans quitter la page (Formspree)
-      var form = document.getElementById('formulaire');
-      var statut = document.getElementById('statut');
-      var bouton = document.getElementById('envoyer');
-      form.addEventListener('submit', function (e) {
-        if (!window.fetch || !window.FormData) return; // envoi classique
-        e.preventDefault();
-        bouton.disabled = true;
-        bouton.textContent = 'Envoi en cours…';
-        statut.className = 'formulaire__statut';
-        statut.textContent = '';
-        fetch(form.action, {
-          method: 'POST',
-          headers: { 'Accept': 'application/json' },
-          body: new FormData(form)
-        })
-          .then(function (r) {
-            if (!r.ok) throw new Error('Erreur ' + r.status);
-            form.reset();
-            statut.className = 'formulaire__statut ok';
-            statut.textContent = 'Merci ! Votre demande a bien été envoyée. Nous vous rappelons très vite.';
-          })
-          .catch(function () {
-            statut.className = 'formulaire__statut erreur';
-            statut.textContent = "L'envoi n'a pas fonctionné. Appelez-nous au 03 20 53 31 73 ou écrivez à infinity.formation@hotmail.com.";
-          })
-          .then(function () {
-            bouton.disabled = false;
-            bouton.textContent = 'Envoyer ma demande';
-          });
-      });
-    })();
-  </script>
+  <script src="js/site.js" defer></script>
 </body>
 </html>
