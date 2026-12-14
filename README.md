@@ -9,15 +9,19 @@ Les polices sont hébergées avec le site (`fonts/`, licence SIL Open Font Licen
 ## Fichiers
 
 - `index.html` : la page d'accueil
-- `mentions-legales.html`, `confidentialite.html` : pages légales (champs `[À COMPLÉTER]` à remplir)
+- `qui-sommes-nous.html` : présentation de l'agence
+- `questions-verifications.html` : les 64 fiches de vérification du permis B et les 12 fiches moto (script `js/verifications.js`)
+- `resultats-permis.html` : consulter son résultat sur RdvPermis
+- `documents.html` : les documents de l'agence en PDF (dossier `documents/`)
+- `mentions-legales.html`, `confidentialite.html` : pages légales
 - `css/style.css` : la feuille de style
 - `js/site.js` : menu mobile, carte chargée à la demande, envoi du formulaire (Formspree)
-- `img/` : logos et favicon · `fonts/` : polices
+- `img/` : logos, favicon et photos (voiture, moto) · `fonts/` : polices · `documents/` : PDF à télécharger
 
 ## Avant la mise en ligne
 
-- Compléter les champs `[À COMPLÉTER]` / `[À CONFIRMER]` : SIRET, raison sociale, représentant légal, tarifs moto.
-- Ajouter les photos de l'agence (voiture, moto, sans personne) à la place des emplacements de l'accueil.
+- Politique de confidentialité : compléter les deux champs `[À COMPLÉTER]` (transfert Formspree, durée de conservation).
+- Partenaires : remplacer les noms par les logos (`img/partenaires/`), une fois les fichiers reçus.
 
 ## Mise en ligne
 

@@ -4,54 +4,157 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Mentions légales — S3K Auto Moto École</title>
-  <meta name="robots" content="noindex">
+  <meta name="description" content="Mentions légales du site S3K Auto Moto École.">
+  <meta name="theme-color" content="#121212">
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+  <!-- En-tête -->
   <header class="entete">
     <div class="conteneur entete__haut">
-      <a href="index.html" class="entete__logo" aria-label="S3K Auto Moto École — accueil"><img src="img/logo-s3k-auto-ecole.png" alt="S3K Auto École" width="1394" height="150"></a>
+      <a href="index.html" class="entete__logo" aria-label="S3K Auto Moto École — accueil">
+        <img src="img/logo-s3k-auto-ecole.png" alt="S3K Auto École" width="1394" height="150">
+      </a>
+      <p class="entete__agence">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        Agence de Roubaix · 15 avenue André Diligent
+      </p>
+      <div class="entete__contact">
+        <p class="entete__tel"><small>Un projet de permis ?</small><a href="tel:+33320533173">03 20 53 31 73</a></p>
+        <a href="https://wa.me/33689413432?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20les%20formations%20S3K." class="btn btn--whatsapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.1z"/><path d="M9.2 8.6c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.6 1.1 1.4 1.9 2.5 2.5l.6-.5c.2-.1.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3 0 .6-.5.8-.6.3-1.6.4-2.9-.2a8 8 0 0 1-3.9-3.9c-.6-1.3-.5-2.3-.1-2.9z"/></svg>WhatsApp<span class="sr-only"> (nouvel onglet)</span></a>
+        <a href="index.html#demande" class="btn btn--or">Nous contacter</a>
+      </div>
+      <div class="entete__mobile">
+        <a href="index.html#demande" class="btn btn--noir">S'inscrire</a>
+        <button type="button" class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="tiroir">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="conteneur entete__bas">
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html#forfaits">Permis B</a>
+        <a href="index.html#moto">Permis moto</a>
+        <a href="index.html#inscription">Inscription</a>
+        <a href="qui-sommes-nous.html">Qui sommes-nous</a>
+        <a href="questions-verifications.html">Questions de vérif</a>
+        <a href="resultats-permis.html">Résultats du permis</a>
+        <a href="documents.html">Documents</a>
+        <a href="index.html#acces">Nous trouver</a>
+      </nav>
+      <div class="entete__actions">
+        <a href="index.html#demande" class="btn btn--noir">S'inscrire</a>
+      </div>
     </div>
   </header>
-  <main class="conteneur legal">
-    <a class="retour" href="index.html">← Retour à l'accueil</a>
+
+  <!-- Menu mobile : panneau latéral -->
+  <div class="tiroir" id="tiroir" aria-hidden="true">
+    <button type="button" class="tiroir__fond" tabindex="-1" aria-label="Fermer le menu" data-fermer></button>
+    <div class="tiroir__panneau" role="dialog" aria-modal="true" aria-label="Menu">
+      <div class="tiroir__tete">
+        <img src="img/logo-s3k-auto-ecole.png" alt="S3K Auto École" width="1394" height="150">
+        <button type="button" class="tiroir__fermer" aria-label="Fermer le menu" data-fermer>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <nav aria-label="Menu du site">
+        <a href="index.html#forfaits">Permis B</a>
+        <a href="index.html#moto">Permis moto</a>
+        <a href="index.html#inscription">Inscription</a>
+        <a href="qui-sommes-nous.html">Qui sommes-nous</a>
+        <a href="questions-verifications.html">Questions de vérif</a>
+        <a href="resultats-permis.html">Résultats du permis</a>
+        <a href="documents.html">Documents</a>
+        <a href="index.html#acces">Nous trouver</a>
+      </nav>
+      <a href="https://wa.me/33689413432?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20les%20formations%20S3K." class="btn btn--whatsapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.1z"/><path d="M9.2 8.6c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.6 1.1 1.4 1.9 2.5 2.5l.6-.5c.2-.1.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3 0 .6-.5.8-.6.3-1.6.4-2.9-.2a8 8 0 0 1-3.9-3.9c-.6-1.3-.5-2.3-.1-2.9z"/></svg>Écrire sur WhatsApp</a>
+      <a href="index.html#demande" class="btn btn--or">S'inscrire en ligne</a>
+    </div>
+  </div>
+
+  <main>
+    <div class="conteneur legal">
     <h1 class="titre">Mentions <span class="or">légales</span></h1>
-    <!-- Les champs [À COMPLÉTER] sont à remplir par l'agence (extrait Kbis, agrément préfectoral). -->
+    <p>S3K AUTO-MOTO-ÉCOLE — INFINITY FORMATION by S3K. Article 6 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique (LCEN).</p>
 
     <h2>Éditeur du site</h2>
     <p>
-      <strong><span class="a-completer">[RAISON SOCIALE]</span></strong>, <span class="a-completer">[FORME JURIDIQUE]</span> au capital de <span class="a-completer">[CAPITAL]</span> €<br>
-      Siège social : <span class="a-completer">[ADRESSE DU SIÈGE]</span><br>
-      RCS <span class="a-completer">[VILLE ET NUMÉRO]</span> · SIRET <span class="a-completer">[14 CHIFFRES]</span><br>
-      TVA intracommunautaire : <span class="a-completer">[NUMÉRO]</span><br>
-      Établissement d'enseignement de la conduite agréé sous le numéro E 26 059 00 170
-    </p>
-    <p>
-      Agence : 15 avenue André Diligent, 59100 Roubaix<br>
-      Téléphone : 03 20 53 31 73 · E-mail : <a href="mailto:contact@s3k-automotoecole.fr">contact@s3k-automotoecole.fr</a>
+      S3K AUTO-MOTO-ÉCOLE — 15 avenue André Diligent, 59100 Roubaix<br>
+      SIRET 109 716 985 00014 · Code NAF 85.53Z (enseignement de la conduite)<br>
+      Agrément préfectoral E 26 059 00 170 — Préfecture du Nord<br>
+      Directrice de la publication : Sabryna AMAROUCHE, exploitante<br>
+      Contact : <a href="mailto:contact@s3k-formation.fr">contact@s3k-formation.fr</a> · <a href="tel:+33320533173">03 20 53 31 73</a> · <a href="tel:+33689413432">06 89 41 34 32</a>
     </p>
 
-    <h2>Directeur de la publication</h2>
-    <p><span class="a-completer">[NOM ET FONCTION DU REPRÉSENTANT LÉGAL]</span></p>
+    <h2>Article 1 – Hébergement du site</h2>
+    <p>OVH SAS, au capital de 50 000 000 € — RCS Lille Métropole 424 761 419 00045 — TVA FR 22 424 761 419<br>2 rue Kellermann, 59100 Roubaix, France — Téléphone : 1007 — <a href="https://www.ovhcloud.com" target="_blank" rel="noopener">www.ovhcloud.com</a></p>
+    <p>Le nom de domaine et l'hébergement sont gérés par OVH SAS pour le compte de S3K AUTO-MOTO-ÉCOLE.</p>
 
-    <h2>Hébergement</h2>
-    <p>OVH SAS, 2 rue Kellermann, 59100 Roubaix, France.</p>
+    <h2>Article 2 – Propriété intellectuelle</h2>
+    <p>L'ensemble du site (nom S3K AUTO-MOTO-ÉCOLE, logo S3K, charte graphique, textes, photographies, documents et supports) est protégé par le Code de la propriété intellectuelle. Toute reproduction, représentation, modification ou diffusion, totale ou partielle, sans autorisation écrite de S3K AUTO-MOTO-ÉCOLE est interdite et constitue une contrefaçon. Les textes officiels cités restent publics.</p>
 
-    <h2>Propriété intellectuelle</h2>
-    <p>Les textes, le logo et les visuels de ce site appartiennent à l'éditeur, sauf mention contraire. Toute reproduction sans autorisation est interdite.</p>
+    <h2>Article 3 – Données personnelles et cookies</h2>
+    <p>Le responsable des traitements est S3K AUTO-MOTO-ÉCOLE, représentée par Sabryna AMAROUCHE. Les données collectées par le site (formulaire de demande d'inscription) sont traitées conformément au règlement général sur la protection des données (RGPD) et à la loi Informatique et Libertés, pour les finalités et durées décrites dans la <a href="confidentialite.html">politique de confidentialité</a>. Elles ne sont ni vendues ni cédées.</p>
+    <p>Vous disposez des droits d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité, en écrivant à <a href="mailto:contact@s3k-formation.fr">contact@s3k-formation.fr</a>, et du droit d'introduire une réclamation auprès de la CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>). Le site ne dépose aucun cookie de mesure d'audience ni de publicité.</p>
 
-    <h2>Tarifs</h2>
-    <p>Les tarifs indiqués sont en euros TTC, à titre indicatif, et peuvent évoluer. Seul le contrat signé à l'agence fait foi.</p>
+    <h2>Article 4 – Responsabilité et liens</h2>
+    <p>Les informations publiées sont vérifiées et mises à jour régulièrement, mais peuvent contenir des erreurs ou des omissions ; seuls font foi les documents contractuels (CGV, contrat ou convention, programme remis). Les liens vers des sites extérieurs sont fournis à titre d'information ; S3K AUTO-MOTO-ÉCOLE n'est pas responsable de leur contenu. Tout contenu illicite ou erreur peut être signalé à <a href="mailto:contact@s3k-formation.fr">contact@s3k-formation.fr</a>.</p>
 
-    <h2>Données personnelles</h2>
-    <p>Voir la <a href="confidentialite.html">politique de confidentialité</a>.</p>
+    <h2>Article 5 – Médiation de la consommation</h2>
+    <p>Conformément aux articles L612-1 et suivants du Code de la consommation, le consommateur peut recourir gratuitement, dans l'année qui suit sa réclamation écrite, au médiateur de la consommation : MÉDIATION CONSOMMATION DÉVELOPPEMENT (ex-CNPM Médiation Consommation) – Esplanade de France, 3 rue J. Constant Milleret, 42000 Saint-Étienne – <a href="https://www.medconsodev.eu" target="_blank" rel="noopener">www.medconsodev.eu</a>.</p>
+
+    <h2>Article 6 – Mise à jour</h2>
+    <p>Mentions légales en vigueur au 10/12/2026 – Sabryna AMAROUCHE, directrice de la publication de S3K AUTO-MOTO-ÉCOLE. Elles sont mises à jour à chaque changement d'éditeur, d'hébergeur ou de coordonnées.</p>
+    <p><a href="documents/mentions-legales-s3k-auto-moto-ecole.pdf">Version PDF</a> · <a href="documents/cgv-s3k-auto-moto-ecole.pdf">Conditions générales de vente (PDF)</a></p>
+    </div>
+
   </main>
+
+  <!-- Pied de page -->
   <footer class="pied">
-    <div class="conteneur pied__bas" style="margin-top:0;border-top:0;padding-top:0">
-      <span>© 2026 S3K Auto Moto École</span>
-      <a href="confidentialite.html">Politique de confidentialité</a>
+    <div class="conteneur">
+      <div class="pied__grille">
+        <div>
+          <img src="img/logo-s3k-auto-ecole-blanc.png" alt="S3K Auto École" width="1394" height="150">
+          <p>Auto-école et moto-école à Roubaix.<br>Permis B, conduite accompagnée, boîte automatique, permis moto.</p>
+          <div class="pied__wa">
+            <a href="https://wa.me/33689413432?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20les%20formations%20S3K." class="btn btn--whatsapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.1z"/><path d="M9.2 8.6c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.6 1.1 1.4 1.9 2.5 2.5l.6-.5c.2-.1.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3 0 .6-.5.8-.6.3-1.6.4-2.9-.2a8 8 0 0 1-3.9-3.9c-.6-1.3-.5-2.3-.1-2.9z"/></svg>Écrivez-nous sur WhatsApp<span class="sr-only"> (nouvel onglet)</span></a>
+          </div>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <p>15 avenue André Diligent, 59100 Roubaix<br><a href="tel:+33320533173">03 20 53 31 73</a> · <a href="tel:+33689413432">06 89 41 34 32</a><br><a href="https://wa.me/33689413432?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20les%20formations%20S3K." target="_blank" rel="noopener">WhatsApp 06 89 41 34 32</a><br><a href="https://wa.me/33646404491?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20les%20formations%20S3K." target="_blank" rel="noopener">WhatsApp 06 46 40 44 91</a><br><a href="mailto:contact@s3k-automotoecole.fr">contact@s3k-automotoecole.fr</a></p>
+        </div>
+        <div>
+          <h2>L'agence</h2>
+          <p>Agrément E 26 059 00 170<br>SIRET 109 716 985 00014<br><a href="qui-sommes-nous.html">Qui sommes-nous</a><br>Le groupe S3K : <a href="https://s3k-formation.fr" target="_blank" rel="noopener">s3k-formation.fr</a></p>
+        </div>
+        <div>
+          <h2>Informations</h2>
+          <p><a href="documents.html">Documents à télécharger</a><br><a href="resultats-permis.html">Résultats du permis</a><br><a href="documents/cgv-s3k-auto-moto-ecole.pdf">Conditions générales de vente</a><br><a href="mentions-legales.html">Mentions légales</a><br><a href="confidentialite.html">Politique de confidentialité</a></p>
+        </div>
+      </div>
+      <div class="pied__bas">
+        <span>© <span id="annee">2026</span> S3K Auto Moto École</span>
+        <span>Tarifs TTC, indicatifs et susceptibles d'évoluer.</span>
+      </div>
     </div>
   </footer>
+
+  <!-- Bulle WhatsApp -->
+  <a href="https://wa.me/33689413432?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20les%20formations%20S3K." class="bulle-wa" target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp au 06 89 41 34 32 (nouvel onglet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.1z"/><path d="M9.2 8.6c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.6 1.1 1.4 1.9 2.5 2.5l.6-.5c.2-.1.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .3 0 .6-.5.8-.6.3-1.6.4-2.9-.2a8 8 0 0 1-3.9-3.9c-.6-1.3-.5-2.3-.1-2.9z"/></svg><span>WhatsApp</span></a>
+
+  <!-- Téléphone : appel et inscription toujours à portée de pouce -->
+  <div class="barre-mobile">
+    <a href="tel:+33320533173" class="btn btn--ligne">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler
+    </a>
+    <a href="index.html#demande" class="btn btn--or">S'inscrire</a>
+  </div>
+
+  <script src="js/site.js" defer></script>
 </body>
 </html>
