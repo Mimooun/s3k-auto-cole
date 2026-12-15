@@ -309,6 +309,9 @@ body.tiroir-ouvert { overflow: hidden; }
 .photo--reelle { border: 0; background: #e9e7e3; padding: 0; }
 .photo--moto { background: #fff; border: 1px solid var(--ligne); }
 .photo--moto img { object-fit: contain; padding: 10px 10px 40px; }
+/* Peugeot 208 : en entier, sur toute la largeur, au-dessus de l'offre et de la moto */
+.hero__visuels .photo--haute.photo--reelle { grid-column: 1 / -1; grid-row: auto; min-height: 0; aspect-ratio: 1248 / 832; }
+.hero__visuels .photo--haute.photo--reelle img { object-fit: cover; }
 .photo--reelle .photo__pastille { z-index: 1; background: var(--encre); color: #fff; }
 
 /* ---------- Tarifs ---------- */
