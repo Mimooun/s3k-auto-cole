@@ -10,7 +10,7 @@ Les polices sont hébergées avec le site (`fonts/`, licence SIL Open Font Licen
 
 - `index.html` : la page d'accueil
 - `qui-sommes-nous.html` : présentation de l'agence
-- `questions-verifications.html` : les 64 fiches de vérification du permis B et les 12 fiches moto (script `js/verifications.js`)
+
 - `resultats-permis.html` : consulter son résultat sur RdvPermis
 - `documents.html` : les documents de l'agence en PDF (dossier `documents/`)
 - `mentions-legales.html`, `confidentialite.html` : pages légales

@@ -57,7 +57,7 @@
       var select = document.getElementById("formation");
       if (valeur && select) {
         var option = Array.prototype.find.call(select.options, function (o) { return o.text === valeur; });
-        select.value = option ? option.value || option.text : "Permis moto";
+        select.value = option ? option.value || option.text : "";
       }
       document.getElementById("demande").scrollIntoView({ behavior: "smooth" });
       var nom = document.querySelector('#formulaire input[name="Nom"]');

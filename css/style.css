@@ -317,6 +317,13 @@ body.tiroir-ouvert { overflow: hidden; }
 /* ---------- Tarifs ---------- */
 .tarifs__sous-titre { margin-top: 28px; font-size: 18px !important; }
 
+/* Forfaits voiture : 5 cartes */
+.grille--forfaits { grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 14px; }
+.grille--forfaits .prix { font-size: 40px; }
+.tarifs__note { margin: -6px 0 14px; font-size: 14px; color: var(--pierre); }
+.lignes dt a { font-weight: 600; }
+.carte-plan.chargee { height: 340px; }
+
 /* ---------- Partenaires ---------- */
 .section--partenaires { padding: 72px 0; }
 .partenaires { margin-top: 32px; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
